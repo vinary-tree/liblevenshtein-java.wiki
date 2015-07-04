@@ -1,1 +1,1 @@
-[The official wiki is kept here.](https://github.com/universal-automata/liblevenshtein/wiki)
+# [The official wiki is kept here.](https://github.com/universal-automata/liblevenshtein/wiki)
